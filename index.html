@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>gruoss — L'aiuto sociosanitario si ordina dal divano</title>
+<meta name="description" content="gruoss: OSS e infermieri verificati a domicilio in Campania. Dal divano, come la pizza.">
+<meta name="theme-color" content="#00BFA6">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="gruoss">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<style>
+:root{
+  --bg:#FFF8F1; --surface:#FFFFFF; --ink:#22314A; --muted:#6B7A8F;
+  --coral:#FF5A5F; --coral-dark:#E04449; --teal:#00BFA6; --teal-deep:#00796B;
+  --mint:#D9F6EF; --peach:#FFF1E3; --sky:#EAF4FF; --sun:#FFC531;
+  --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+  background:var(--bg); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,248,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(14,124,107,.12)}
+.nav{display:flex;align-items:center;justify-content:space-between;max-width:1080px;margin:0 auto;padding:12px 22px}
+.wordmark{font-weight:800;font-size:24px;letter-spacing:-.5px;color:var(--ink);text-decoration:none}
+.wordmark b{color:var(--coral);font-weight:800}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;opacity:.8}
+.nav-links a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:14px 28px;font-weight:800;font-size:16px;text-decoration:none;border:none;cursor:pointer;transition:transform .12s ease}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:linear-gradient(135deg,#0E9F8A,#00796B);color:#fff;box-shadow:0 8px 20px rgba(0,121,107,.28)}
+.btn-quiet{background:#EAF7F3;color:#00796B;border:1.5px solid rgba(0,121,107,.4)}
+.btn-sm{padding:10px 20px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:64px 0 40px}
+.kicker{display:inline-block;background:#fff;border:1.5px solid rgba(14,124,107,.35);color:var(--teal-deep);font-weight:800;font-size:13px;padding:7px 16px;border-radius:999px;margin-bottom:18px}
+h1{font-size:clamp(34px,5.2vw,58px);line-height:1.04;letter-spacing:-1.5px;font-weight:800}
+h1 .accent{color:var(--coral)}
+.lead{font-size:18px;color:var(--muted);margin:18px 0 26px;max-width:34em}
+.lead strong{color:var(--ink)}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.micro{font-size:13px;color:var(--muted);margin-top:14px}
+.phone-wrap{display:flex;justify-content:center}
+.phone{width:290px;border-radius:44px;background:#0E2A33;padding:12px;box-shadow:0 30px 60px rgba(14,124,107,.25)}
+.phone-screen{background:var(--bg);border-radius:34px;overflow:hidden;padding:18px 16px 22px;text-align:center}
+.pill-where{background:#fff;border-radius:999px;padding:12px 18px;font-weight:800;font-size:15px;box-shadow:0 4px 12px rgba(0,0,0,.06);margin:6px 4px 14px}
+.cat-row{display:flex;gap:10px;justify-content:center;margin-bottom:14px}
+.cat{display:flex;flex-direction:column;align-items:center;gap:6px}
+.cat img{width:64px;height:64px;border-radius:50%;background:#fff;box-shadow:0 6px 14px rgba(0,0,0,.08);border:2px solid #0E7C6B}
+.cat span{font-size:10px;font-weight:800;background:#fff;border-radius:999px;padding:3px 9px;border:1.5px solid #0E7C6B}
+.searchbar{background:#fff;border-radius:999px;padding:12px 16px;display:flex;gap:8px;align-items:center;color:var(--muted);font-size:14px;box-shadow:0 4px 12px rgba(0,0,0,.05);margin-bottom:16px}
+.searchbar i{font-style:normal;background:var(--coral);color:#fff;border-radius:50%;width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;margin-left:auto;font-size:16px}
+.phone h3{font-size:22px;letter-spacing:-.5px;line-height:1.2;margin:8px 0}
+.phone .mini{font-size:12px;color:var(--muted)}
+.strip{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:26px 0 8px}
+.chip{background:#fff;border:1.5px solid rgba(14,124,107,.25);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700}
+.chip b{color:var(--teal-deep)}
+section.block{padding:56px 0}
+h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-1px;line-height:1.1;margin-bottom:8px}
+.sub{color:var(--muted);font-size:16px;margin-bottom:28px;max-width:36em}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--surface);border-radius:var(--radius);padding:26px 22px;box-shadow:0 10px 28px rgba(14,124,107,.08);border:1px solid rgba(14,124,107,.1)}
+.card .n{font-size:13px;font-weight:800;color:var(--coral);letter-spacing:1.5px;margin-bottom:10px}
+.card h3{font-size:19px;margin-bottom:8px;letter-spacing:-.3px}
+.card p{font-size:14.5px;color:var(--muted)}
+.card img.k{width:84px;height:84px;border-radius:50%;background:var(--peach);margin-bottom:14px;object-fit:cover}
+.band{background:linear-gradient(135deg,#0E9F8A,#00796B);border-radius:28px;color:#fff;padding:44px 34px;text-align:center;margin:20px 0}
+.band h2{color:#fff}
+.band p{opacity:.9;max-width:34em;margin:10px auto 24px}
+.band .btn-primary{background:#fff;color:var(--teal-deep);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.cover{background:var(--surface);border:1px solid rgba(14,124,107,.12);border-radius:var(--radius);padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.cover img{width:100%;max-width:340px;border-radius:20px;justify-self:center}
+.kv{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed rgba(14,124,107,.25);font-size:14.5px}
+.kv:last-child{border-bottom:none}
+.kv b{text-align:right}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+footer{padding:40px 0 60px;text-align:center;color:var(--muted);font-size:13px}
+footer .wordmark{font-size:20px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.on{opacity:1;transform:none}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:44px}
+  .grid3,.dl,.cover{grid-template-columns:1fr}
+  .nav-links a{display:none}
+  .nav-links a.cta-m{display:inline-flex}
+}
+@media (prefers-reduced-motion: reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="nav">
+    <a class="wordmark" href="#top">gru<b>oss</b></a>
+    <nav class="nav-links">
+      <a href="#come-funziona">Come funziona</a>
+      <a href="#perche">Perché gruoss</a>
+      <a href="#operatori">Operatori</a>
+      <a href="#scarica" class="btn btn-primary btn-sm cta-m">Scarica l'app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <section class="hero">
+    <div>
+      <span class="kicker">Napoli · Assistenza domiciliare verificata</span>
+      <h1>L'aiuto sociosanitario si ordina dal divano. <span class="accent">Come la pizza.</span></h1>
+      <p class="lead">OSS e infermieri <strong>verificati all'albo</strong> a domicilio, con <strong>tracking live</strong> e pagamento tracciato. Niente passaparola, niente nero: apri l'app e arriva un professionista.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/vikyj636/gruoss/releases/latest">Scarica per Android</a>
+        <a class="btn btn-quiet" href="https://oracode.duckdns.org/preview/gruoss-pwa/">Apri su iPhone</a>
+      </div>
+      <p class="micro">Beta aperta in Campania · iPhone via web app, Android via APK</p>
+    </div>
+    <div class="phone-wrap">
+      <div class="phone" role="img" aria-label="Anteprima dell'app gruoss">
+        <div class="phone-screen">
+          <div class="pill-where">📍 Dove sei?</div>
+          <div class="cat-row">
+            <div class="cat"><img src="./assets/oss.png" alt="Assistenza"><span>Assistenza</span></div>
+            <div class="cat"><img src="./assets/nurse.png" alt="Farmaci"><span>Farmaci</span></div>
+            <div class="cat"><img src="./assets/fisio.png" alt="Monitoraggio"><span>Monitoraggi</span></div>
+          </div>
+          <div class="searchbar">🔍 Di cosa hai bisogno? <i>→</i></div>
+          <h3>Chiami e arriva subito un operatore!</h3>
+          <p class="mini">Attivo in Campania · Urgenze? 112</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <span class="chip"><b>✓</b> Verificati all'albo</span>
+    <span class="chip"><b>◉</b> Tracking live</span>
+    <span class="chip"><b>↩</b> Rimborso garantito</span>
+  </div>
+
+  <section class="block" id="come-funziona">
+    <h2 class="reveal">Dal bisogno alla porta in 3 mosse</h2>
+    <p class="sub reveal">Niente telefonate a vuoto, niente attese al buio. Tutto dentro l'app, tutto tracciato.</p>
+    <div class="grid3">
+      <article class="card reveal"><div class="n">01</div><h3>Scegli cosa serve</h3><p>Assistenza, farmaci, monitoraggi, medicazioni, trattamenti: descrivi il bisogno e conferma indirizzo e orario.</p></article>
+      <article class="card reveal"><div class="n">02</div><h3>Segui l'arrivo</h3><p>Il primo operatore verificato e disponibile accetta. Lo vedi arrivare sulla mappa, minuto per minuto.</p></article>
+      <article class="card reveal"><div class="n">03</div><h3>Paga in sicurezza</h3><p>Paghi prima con carta o online. Se nessuno prende in carico, il rimborso è automatico.</p></article>
+    </div>
+  </section>
+
+  <section class="block" id="perche">
+    <h2 class="reveal">Perché ci si può fidare</h2>
+    <p class="sub reveal">Il 56,6% dei rapporti di cura domestici è irregolare. gruoss nasce per ribaltarlo, con tre garanzie tecniche — non promesse.</p>
+    <div class="grid3">
+      <article class="card reveal"><img class="k" src="./assets/nurse.png" alt="Verifica credenziali"><h3>Credenziali verificate</h3><p>Albo FNOPI per gli infermieri, attestati regionali per gli OSS, più revisione umana. Chi non passa, non lavora.</p></article>
+      <article class="card reveal"><img class="k" src="./assets/house.png" alt="Privacy"><h3>Privacy by design</h3><p>L'indirizzo esatto si svela solo dopo l'accettazione. Posizione approssimata (~1 km), nessun tracciamento inutile.</p></article>
+      <article class="card reveal"><img class="k" src="./assets/drop.webp" alt="Pagamenti tracciati"><h3>Pagamenti tracciati</h3><p>Importo chiaro prima di confermare, transazioni registrate, rimborso automatico se la richiesta resta senza risposta.</p></article>
+    </div>
+  </section>
+
+  <section class="block" id="operatori">
+    <h2 class="reveal">Sei un OSS o un infermiere?</h2>
+    <p class="sub reveal">Verificati una volta, ricevi offerte vicino a te, con netto sempre visibile e storico compensi esportabile per il fisco.</p>
+    <div class="band reveal">
+      <h2>200 operatori in attivazione</h2>
+      <p>La rete parte da rapporti reali: due cliniche a San Sebastiano al Vesuvio e ~200 tra OSS e infermieri già in contatto con noi.</p>
+      <a class="btn btn-primary" href="https://github.com/vikyj636/gruoss/releases/latest">Unisciti come pro</a>
+    </div>
+  </section>
+
+  <section class="block" id="copertura">
+    <h2 class="reveal">Radici in Campania</h2>
+    <p class="sub reveal">Si parte da dove la rete esiste già, con un pilota misurabile quartiere per quartiere.</p>
+    <div class="cover reveal">
+      <img src="./assets/house.webp" alt="Casa con assistenza gruoss">
+      <div>
+        <div class="kv"><span>Prime cliniche partner</span><b>San Sebastiano al Vesuvio</b></div>
+        <div class="kv"><span>Rete pro in attivazione</span><b>~200 OSS e infermieri</b></div>
+        <div class="kv"><span>Pilota</span><b>Napoli, tre fasi, KPI pubblici</b></div>
+        <div class="kv"><span>Dove siamo</span><b>Campania, Italia</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="scarica">
+    <div class="band reveal">
+      <h2>Provalo dal divano.</h2>
+      <p>Android: installa l'APK. iPhone: aggiungi la web app alla schermata Home. Stesso servizio, stessi operatori verificati.</p>
+      <div class="cta-row" style="justify-content:center">
+        <a class="btn btn-primary" href="https://github.com/vikyj636/gruoss/releases/latest">Scarica per Android</a>
+        <a class="btn btn-primary" href="https://oracode.duckdns.org/preview/gruoss-pwa/">Apri su iPhone</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="wordmark">gru<b>oss</b></div>
+    <p style="margin-top:8px">© gruoss · Campania, Italia · Beta: il servizio è in pilotaggio, i territori si aprono progressivamente.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    for (var i = 0; i < els.length; i++) els[i].classList.add('on');
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    for (var i = 0; i < entries.length; i++) {
+      if (entries[i].isIntersecting) { entries[i].target.classList.add('on'); io.unobserve(entries[i].target); }
+    }
+  }, {threshold: 0.12});
+  for (var j = 0; j < els.length; j++) io.observe(els[j]);
+})();
+</script>
+</body>
+</html>
