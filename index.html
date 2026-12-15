@@ -83,6 +83,17 @@ h2{font-size:clamp(26px,3.4vw,38px);letter-spacing:-1px;line-height:1.1;margin-b
 .dl{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 footer{padding:40px 0 60px;text-align:center;color:var(--muted);font-size:13px}
 footer .wordmark{font-size:20px}
+.field-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0;align-items:stretch}
+.pick{display:flex;gap:8px;align-items:flex-start;text-align:left;border:1.5px solid rgba(14,124,107,.35);border-radius:14px;padding:10px 14px;cursor:pointer;flex:1 1 160px;max-width:230px;background:#fff}
+.pick input{margin-top:4px;accent-color:#0E7C6B}
+.pick strong{display:block;font-size:14px}
+.pick small{color:var(--muted);font-size:12px;line-height:1.4}
+#lead-email{flex:2;min-width:200px;border:1.5px solid rgba(14,124,107,.35);border-radius:999px;padding:14px 20px;font-size:16px;font-family:inherit;color:var(--ink);background:#fff}
+#lead-email:focus{outline:2px solid var(--teal);border-color:var(--teal)}
+.form-note{font-size:12.5px;color:var(--muted);margin-top:10px}
+.form-note a{color:#00796B;font-weight:700}
+.form-ok{color:#0B7C6A;font-weight:700}
+.form-err{color:#C0392B;font-weight:700}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.on{opacity:1;transform:none}
 @media (max-width:860px){
@@ -117,10 +128,10 @@ footer .wordmark{font-size:20px}
       <h1>L'aiuto sociosanitario si ordina dal divano. <span class="accent">Come la pizza.</span></h1>
       <p class="lead">OSS e infermieri <strong>verificati all'albo</strong> a domicilio, con <strong>tracking live</strong> e pagamento tracciato. Niente passaparola, niente nero: apri l'app e arriva un professionista.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://github.com/vikyj636/gruoss/releases/latest">Scarica per Android</a>
-        <a class="btn btn-quiet" href="https://oracode.duckdns.org/preview/gruoss-pwa/">Apri su iPhone</a>
+        <a class="btn btn-primary" href="#interesse">Avvisami al lancio</a>
+        <a class="btn btn-quiet" href="#come-funziona">Come funziona</a>
       </div>
-      <p class="micro">Beta aperta in Campania · iPhone via web app, Android via APK</p>
+      <p class="micro">Stiamo aprendo quartiere per quartiere · lascia la mail, ti chiamiamo noi</p>
     </div>
     <div class="phone-wrap">
       <div class="phone" role="img" aria-label="Anteprima dell'app gruoss">
@@ -171,7 +182,7 @@ footer .wordmark{font-size:20px}
     <div class="band reveal">
       <h2>200 operatori in attivazione</h2>
       <p>La rete parte da rapporti reali: due cliniche a San Sebastiano al Vesuvio e ~200 tra OSS e infermieri già in contatto con noi.</p>
-      <a class="btn btn-primary" href="https://github.com/vikyj636/gruoss/releases/latest">Unisciti come pro</a>
+      <a class="btn btn-primary" href="#interesse" data-interest="operatore">Unisciti come pro</a>
     </div>
   </section>
 
@@ -189,14 +200,23 @@ footer .wordmark{font-size:20px}
     </div>
   </section>
 
-  <section class="block" id="scarica">
-    <div class="band reveal">
-      <h2>Provalo dal divano.</h2>
-      <p>Android: installa l'APK. iPhone: aggiungi la web app alla schermata Home. Stesso servizio, stessi operatori verificati.</p>
-      <div class="cta-row" style="justify-content:center">
-        <a class="btn btn-primary" href="https://github.com/vikyj636/gruoss/releases/latest">Scarica per Android</a>
-        <a class="btn btn-primary" href="https://oracode.duckdns.org/preview/gruoss-pwa/">Apri su iPhone</a>
-      </div>
+  <section class="block" id="interesse">
+    <div class="card reveal" style="text-align:center">
+      <h2>Avvisami al lancio</h2>
+      <p class="sub" style="margin-left:auto;margin-right:auto">Stiamo aprendo quartiere per quartiere. Lascia la mail e dicci chi sei: ti ricontattiamo noi.</p>
+      <form id="lead-form" novalidate>
+        <div class="field-row" role="radiogroup" aria-label="Tipo di interesse">
+          <label class="pick"><input type="radio" name="interesse" value="operatore"><span><strong>Sono un operatore</strong><small>OSS / infermiere: voglio entrare nella rete</small></span></label>
+          <label class="pick"><input type="radio" name="interesse" value="lancio" checked><span><strong>Voglio il servizio</strong><small>Avvisami quando &egrave; attivo nella mia zona</small></span></label>
+          <label class="pick"><input type="radio" name="interesse" value="investitore"><span><strong>Sono un investitore</strong><small>Voglio partecipare al round</small></span></label>
+        </div>
+        <div class="field-row">
+          <input type="email" id="lead-email" name="email" placeholder="nome@esempio.it" autocomplete="email" required aria-label="La tua email">
+          <button class="btn btn-primary" type="submit" id="lead-submit">Avvisami</button>
+        </div>
+        <p class="form-note" id="lead-msg" role="status"></p>
+        <p class="form-note">Niente spam: solo il lancio. Cancellazione anytime scrivendo a <a href="mailto:privacy@gruoss.it">privacy@gruoss.it</a>.</p>
+      </form>
     </div>
   </section>
 </main>
@@ -232,6 +252,48 @@ footer .wordmark{font-size:20px}
     }
   }, {threshold: 0.12});
   for (var j = 0; j < els.length; j++) io.observe(els[j]);
+})();
+(function(){
+  var form = document.getElementById('lead-form');
+  if (!form) return;
+  var email = document.getElementById('lead-email');
+  var msg = document.getElementById('lead-msg');
+  var btn = document.getElementById('lead-submit');
+  function say(t, ok){ msg.textContent = t; msg.className = 'form-note ' + (ok ? 'form-ok' : 'form-err'); }
+  var presels = document.querySelectorAll('[data-interest]');
+  for (var k = 0; k < presels.length; k++) {
+    presels[k].addEventListener('click', function(){
+      var v = this.getAttribute('data-interest');
+      var r = form.querySelector('input[name="interesse"][value="' + v + '"]');
+      if (r) r.checked = true;
+    });
+  }
+  var EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (email.value || '').trim().toLowerCase();
+    if (!EMAIL_RE.test(v)) { say('Controlla l\u2019indirizzo email.', false); email.focus(); return; }
+    var kind = 'lancio';
+    var sel = form.querySelector('input[name="interesse"]:checked');
+    if (sel) kind = sel.value;
+    btn.disabled = true;
+    var orig = btn.textContent; btn.textContent = 'Invio\u2026';
+    fetch('https://dojlwijuvnnczusveuba.supabase.co/rest/v1/brochure_leads', {
+      method: 'POST',
+      headers: {
+        'apikey': 'sb_publishable_dMY09aNhJjgXDPXbgvWS4w__uz-OWo_',
+        'Authorization': 'Bearer sb_publishable_dMY09aNhJjgXDPXbgvWS4w__uz-OWo_',
+        'Content-Type': 'application/json',
+        'Prefer': 'return=minimal'
+      },
+      body: JSON.stringify({ email: v, interest: kind, source: 'sito' })
+    }).then(function(res){
+      if (res.status === 201 || res.status === 200) { say('Fatto! Ti avviseremo noi. Grazie.', true); form.reset(); }
+      else if (res.status === 409) { say('Questa email \u00e8 gi\u00e0 dei nostri: ti contatteremo.', true); }
+      else { throw new Error('http ' + res.status); }
+    }).catch(function(){ say('Qualcosa non va: riprova tra poco.', false); })
+    .then(function(){ btn.disabled = false; btn.textContent = orig; });
+  });
 })();
 </script>
 </body>
