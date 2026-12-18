@@ -30,9 +30,9 @@ body{
   background:var(--bg); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased;
 }
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header.site{position:sticky;top:0;z-index:50;background:#00BFA5}
+header.site{position:sticky;top:0;z-index:50;background:#FFF8F1;border-bottom:1px solid rgba(34,49,74,.1)}
 .nav{display:flex;align-items:center;justify-content:space-between;max-width:1080px;margin:0 auto;padding:12px 24px}
-.wordmark{font-family:"Bagel Fat One",-apple-system,"Segoe UI",Inter,sans-serif;font-weight:400;font-size:30px;letter-spacing:0;color:#FFFFFF;text-decoration:none}
+.wordmark{display:inline-flex;align-items:center;text-decoration:none}.wordmark img{height:34px;width:auto;display:block}
 .wordmark b{color:#FFFFFF;font-weight:400}
 .nav-links{display:flex;gap:24px;align-items:center}
 .nav-links a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;opacity:.8}
@@ -114,7 +114,7 @@ footer .wordmark{font-size:20px}
 <body>
 <header class="site">
   <div class="nav">
-    <a class="wordmark" href="#top">gru<b>OSS!</b></a>
+    <a class="wordmark" href="#top" aria-label="gruOSS!"><img src="./assets/brand/logo-lockup-ink.svg" alt="gruOSS!"></a>
     <nav class="nav-links">
       <a href="#come-funziona">Come funziona</a>
       <a href="#perche">Perché gruoss</a>
