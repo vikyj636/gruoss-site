@@ -1,0 +1,26 @@
+Gruoss — Linee guida essenziali (dicembre 2026)
+
+Marchio: Sassolino (g a sasso con punto satellite corallo #FF5A5F) +
+wordmark gruOSS! in Bagel Fat One convertito in tracciati.
+Usare sempre i file forniti, mai ricomporre il wordmark con un font.
+
+Area di rispetto: spazio pari a 2x il diametro del punto corallo.
+Dimensione minima lockup: 96 px a schermo, 24 mm in stampa.
+
+Da fare:
+- Prova di fiducia sempre presente (fonte, numero, nome)
+- Persone vere in foto e video, luce naturale
+- Prezzi prima della conferma: base, urgenza +20%, notte +20%, totale
+
+Da non fare:
+- Non ricolorare il marchio, non separare il punto corallo
+- Non deformare il logo
+- Niente immagini generate da AI per volti, voci o scene
+- Niente linguaggio da commissioni: Gruoss porta a casa operatori
+  sanitari verificati (OSS e infermieri, credenziali su FNOPI e SILF)
+
+Tipografia (SIL Open Font License 1.1, uso commerciale libero):
+Bagel Fat One (wordmark), Bricolage Grotesque (titoli),
+Public Sans (testi), IBM Plex Mono (etichette e dati).
+
+Promessa: "Sai chi entra in casa tua. L'abbiamo verificato noi."

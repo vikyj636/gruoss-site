@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Press kit — gruOSS!</title>
+<meta name="description" content="Materiali per la stampa su Gruoss: assistenza domiciliare verificata in Campania, OSS e infermieri controllati su albo FNOPI e portale SILF.">
+<meta name="theme-color" content="#00BFA5">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Bricolage+Grotesque:wght@500;600&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF8F1; --surface:#FFFFFF; --ink:#22314A; --muted:#5E6E85;
+  --coral:#FF5A5F; --teal:#00BFA5; --teal-deep:#00796B; --mint:#D9F6EF;
+  --line:rgba(34,49,74,.1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Public Sans",-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;padding:16px 0}
+.wordmark{font-family:"Bagel Fat One",cursive;font-size:22px;color:var(--ink);text-decoration:none}
+.wordmark b{color:var(--teal-deep);font-weight:400}
+.nav a.link{color:var(--muted);text-decoration:none;font-size:15px}
+.nav a.link:hover{color:var(--ink)}
+.nav .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--teal-deep);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 18px;border-radius:10px;border:1px solid var(--teal-deep)}
+.btn.ghost{background:transparent;color:var(--teal-deep)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--teal-deep);outline-offset:2px}
+.hero{padding:56px 0 40px}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal-deep);letter-spacing:.02em}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:40px;line-height:1.12;margin:12px 0 12px;max-width:640px}
+.lead{color:var(--muted);max-width:600px;font-size:17px}
+.hero-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:26px;margin-bottom:8px}
+.sub{color:var(--muted);max-width:640px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{font-size:16px;font-weight:600;margin-bottom:4px}
+.card p{color:var(--muted);font-size:14px}
+.card .figure{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:30px;color:var(--teal-deep);font-variant-numeric:tabular-nums;margin-bottom:4px}
+.boiler{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:16px}
+.boiler .tag{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal-deep);margin-bottom:8px}
+.boiler p{font-size:16px}
+.boiler button{margin-top:16px;font-family:"IBM Plex Mono",monospace;font-size:12px;background:none;border:1px solid var(--line);border-radius:6px;padding:6px 10px;color:var(--teal-deep);cursor:pointer}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step .n{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--coral);margin-bottom:8px}
+.step h3{font-size:16px;font-weight:600;margin-bottom:4px}
+.step p{color:var(--muted);font-size:14px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.shots figure{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px}
+.shots img{width:100%;height:auto;border-radius:8px;display:block}
+.shots figcaption{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);margin-top:8px}
+.moment{background:var(--teal);border-radius:20px;padding:40px 24px;display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.moment img{max-width:280px;width:60%;height:auto}
+.moment .txt{flex:1;min-width:240px}
+.moment h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:24px;color:#fff;margin-bottom:8px}
+.moment p{color:#E6FBF6;font-size:15px;max-width:420px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:12px 16px;font-size:15px;border-bottom:1px solid var(--line)}
+th{font-weight:600;background:var(--mint);width:220px}
+tr:last-child td,tr:last-child th{border-bottom:none}
+td a{color:var(--teal-deep);text-decoration:none;font-weight:600}
+.dl{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.dl a{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal-deep);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--surface)}
+.dl a:hover{border-color:var(--teal-deep)}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px}
+footer a{color:var(--teal-deep);text-decoration:none;font-weight:600}
+@media (max-width:640px){h1{font-size:32px}th{width:140px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="wordmark" href="/">gru<b>OSS!</b></a>
+    <a class="link" href="/brand-kit">Brand kit</a>
+    <a class="link" href="/press-kit">Press kit</a>
+    <span class="spacer"></span>
+    <a class="btn ghost" href="/">Torna al sito</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="eyebrow">Press kit · dicembre 2026</p>
+    <h1>Gruoss per la stampa</h1>
+    <p class="lead">Testi pronti da citare, fatti verificabili, screenshot e logo. Gruoss porta a casa operatori sanitari verificati: la fiducia non si dichiara, si controlla su fonti ufficiali.</p>
+    <div class="hero-actions">
+      <a class="btn" href="./assets/press/gruoss-press-kit.zip" download>Scarica il pacchetto stampa</a>
+      <a class="btn ghost" href="#contatti">Contatti stampa</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>Chi è Gruoss, in breve</h2>
+    <div class="boiler">
+      <p class="tag">Boilerplate breve · 50 parole</p>
+      <p id="boiler-short">Gruoss è il servizio di assistenza domiciliare verificata per le famiglie campane: OSS e infermieri con credenziali controllate su fonti pubbliche ufficiali, albo FNOPI e portale SILF Campania, prima della prenotazione. Sai chi entra in casa tua. L'abbiamo verificato noi.</p>
+      <button data-copy-target="boiler-short">Copia il testo</button>
+    </div>
+    <div class="boiler">
+      <p class="tag">Boilerplate esteso</p>
+      <p id="boiler-long">Gruoss è una piattaforma di assistenza domiciliare verificata, attiva in pilotaggio in Campania. A differenza degli elenchi statici costruiti su profili autodichiarati, Gruoss controlla le credenziali di infermieri e OSS su fonti pubbliche ufficiali — l'albo FNOPI per gli infermieri e il portale SILF della Regione Campania per gli OSS — prima che un operatore possa ricevere prenotazioni, e segue ogni prestazione con un invio tracciato. Le famiglie prenotano dal telefono, vedono il prezzo completo prima di confermare, con maggiorazioni trasparenti per urgenza e notte, e ricevono il documento fiscale della prestazione. Gruoss è stata presentata a SIOS26 Winter, a Milano, il 16 dicembre 2026. È fondata da Victor Bibiano, Senior Technical Product Manager, e Pierluigi Gallo, co-founder.</p>
+      <button data-copy-target="boiler-long">Copia il testo</button>
+    </div>
+  </section>
+
+  <section>
+    <h2>Fatti chiave</h2>
+    <div class="grid">
+      <div class="card"><p class="figure">2 fonti</p><h3>Verifica su registri ufficiali</h3><p>Albo FNOPI per gli infermieri, portale SILF Campania per gli OSS. Controllo prima della prima prenotazione, non dopo.</p></div>
+      <div class="card"><p class="figure">90 giorni</p><h3>Pilota in Campania</h3><p>Attivazione per quartieri, con operatori verificati e famiglie pilota, prima dell'apertura territoriale completa.</p></div>
+      <div class="card"><p class="figure">+20% / +20%</p><h3>Prezzi detti prima</h3><p>Maggiorazioni fisse e dichiarate per urgenza e fascia notturna. Il totale si vede prima di confermare, mai dopo.</p></div>
+      <div class="card"><p class="figure">16 dic 2026</p><h3>Presentazione pubblica</h3><p>SIOS26 Winter, Palazzo Mezzanotte, Milano: prima presentazione del progetto a investitori e operatori del settore.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Come funziona</h2>
+    <div class="steps">
+      <div class="step"><p class="n">01</p><h3>La famiglia chiede</h3><p>Dal telefono, in pochi tocchi: tipo di prestazione, giorno, fascia oraria. Il prezzo completo è visibile subito.</p></div>
+      <div class="step"><p class="n">02</p><h3>Gruoss assegna un operatore verificato</h3><p>Solo operatori con credenziali controllate su FNOPI o SILF ricevono la richiesta. L'assegnazione è tracciata.</p></div>
+      <div class="step"><p class="n">03</p><h3>L'operatore entra in casa</h3><p>La famiglia sa chi arriva, con quali credenziali verificate. A prestazione conclusa riceve il documento fiscale.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Immagini</h2>
+    <p class="sub">Screenshot dell'app e materiale di marca, liberi per uso editoriale con citazione «Gruoss». Le persone nelle campagne Gruoss sono sempre reali: nessuna immagine generata da AI.</p>
+    <div class="shots">
+      <figure><img src="./assets/press/g-gruoss-1.jpg" alt="Schermata Gruoss 1"><figcaption>App · schermata 1</figcaption></figure>
+      <figure><img src="./assets/press/g-gruoss-2.jpg" alt="Schermata Gruoss 2"><figcaption>App · schermata 2</figcaption></figure>
+      <figure><img src="./assets/press/g-gruoss-3.jpg" alt="Schermata Gruoss 3"><figcaption>App · schermata 3</figcaption></figure>
+      <figure><img src="./assets/press/g-gruoss-4.jpg" alt="Schermata Gruoss 4"><figcaption>App · schermata 4</figcaption></figure>
+      <figure><img src="./assets/press/g-gruoss-5.jpg" alt="Schermata Gruoss 5"><figcaption>App · schermata 5</figcaption></figure>
+      <figure><img src="./assets/press/g-gruoss-6.jpg" alt="Schermata Gruoss 6"><figcaption>App · schermata 6</figcaption></figure>
+    </div>
+    <div class="moment" style="margin-top:24px">
+      <img src="./assets/press/sticker-alto-mani-v2.png" alt="Sticker Gruoss con due mani e la scritta AIU TO!">
+      <div class="txt">
+        <h3>«Chiedi una mano… con una mano»</h3>
+        <p>Lo sticker delle mani è il segno di strada di Gruoss: due palmi, la scritta AIU TO! e il marchio Sassolino. Lo trovi nelle farmacie del pilota, con QR per quartiere.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Logo per la stampa</h2>
+    <p class="sub">File vettoriali e PNG ad alta risoluzione. Regole complete nel <a href="/brand-kit" style="color:var(--teal-deep);font-weight:600">brand kit</a>.</p>
+    <div class="dl">
+      <a href="./assets/brand/logo-lockup-bianco.svg" download>Lockup SVG bianco</a>
+      <a href="./assets/brand/logo-lockup-ink.svg" download>Lockup SVG inchiostro</a>
+      <a href="./assets/brand/logo-sassolino.svg" download>Marchio SVG</a>
+      <a href="./assets/brand/logo-lockup-1200.png" download>Lockup PNG</a>
+      <a href="./assets/brand/logo-mark-800.png" download>Marchio PNG</a>
+    </div>
+  </section>
+
+  <section id="contatti">
+    <h2>Contatti stampa</h2>
+    <table>
+      <tr><th>Founder</th><td>Victor Bibiano · <a href="mailto:vik.bibiano@gmail.com">vik.bibiano@gmail.com</a> · +39 328 723 4770</td></tr>
+      <tr><th>Co-founder</th><td>Pierluigi Gallo · +39 339 648 3559</td></tr>
+      <tr><th>Sito</th><td><a href="https://www.gruoss.it">www.gruoss.it</a></td></tr>
+      <tr><th>Area pilota</th><td>Campania, Italia</td></tr>
+    </table>
+    <div class="dl" style="margin-top:20px">
+      <a href="./assets/press/gruoss-press-kit.zip" download>Scarica gruoss-press-kit.zip</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© gruOSS! · Campania, Italia · <a href="/">Sito</a> · <a href="/brand-kit">Brand kit</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Termini</a></p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('[data-copy-target]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.getAttribute('data-copy-target'));
+    if(el&&navigator.clipboard){navigator.clipboard.writeText(el.textContent.trim());}
+    b.textContent='Copiato';
+    setTimeout(function(){b.textContent='Copia il testo';},1400);
+  });
+});
+</script>
+</body>
+</html>

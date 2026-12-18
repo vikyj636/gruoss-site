@@ -1,0 +1,11 @@
+Gruoss — Palette ufficiale (dicembre 2026)
+
+Menta identita      #00BFA5  colore di marca, grandi campi, logo stage
+Menta profondo      #00796B  testi, pulsanti, stampa (contrasto 5.32:1 col bianco)
+Corallo satellite   #FF5A5F  punto satellite del marchio, accenti minimi
+Inchiostro          #22314A  testi su fondi chiari, logo su chiaro
+Crema               #FFF8F1  fondo pagina
+Menta chiaro        #D9F6EF  superfici secondarie
+
+Regola di leggibilita: il bianco su #00BFA5 ha contrasto ~2.3:1, insufficiente
+per i testi. Dove c'e testo da leggere si usa il menta profondo #00796B.

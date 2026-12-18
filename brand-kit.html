@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brand kit — gruOSS!</title>
+<meta name="description" content="Logo, colori, tipografia e regole d'uso del marchio Gruoss, l'assistenza domiciliare verificata.">
+<meta name="theme-color" content="#00BFA5">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Bricolage+Grotesque:wght@500;600&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF8F1; --surface:#FFFFFF; --ink:#22314A; --muted:#5E6E85;
+  --coral:#FF5A5F; --teal:#00BFA5; --teal-deep:#00796B; --mint:#D9F6EF;
+  --line:rgba(34,49,74,.1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Public Sans",-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;padding:16px 0}
+.wordmark{font-family:"Bagel Fat One",cursive;font-size:22px;color:var(--ink);text-decoration:none}
+.wordmark b{color:var(--teal-deep);font-weight:400}
+.nav a.link{color:var(--muted);text-decoration:none;font-size:15px}
+.nav a.link:hover{color:var(--ink)}
+.nav .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--teal-deep);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 18px;border-radius:10px;border:1px solid var(--teal-deep)}
+.btn.ghost{background:transparent;color:var(--teal-deep)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--teal-deep);outline-offset:2px}
+.hero{padding:56px 0 40px}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal-deep);letter-spacing:.02em}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:40px;line-height:1.12;margin:12px 0 12px;max-width:640px}
+.lead{color:var(--muted);max-width:600px;font-size:17px}
+.hero-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.stage{background:var(--teal);border-radius:20px;padding:56px 24px;display:flex;justify-content:center;margin:40px 0 8px}
+.stage img{max-width:420px;width:72%;height:auto}
+.stage-note{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted);text-align:center;padding:8px 0 0}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:26px;margin-bottom:8px}
+.sub{color:var(--muted);max-width:640px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card .preview{height:120px;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.preview.mint{background:var(--teal)}
+.preview.cream{background:var(--bg);border:1px solid var(--line)}
+.preview.ink{background:var(--ink)}
+.preview img{max-height:72px;max-width:80%}
+.card h3{font-size:16px;font-weight:600;margin-bottom:4px}
+.card p{color:var(--muted);font-size:14px;margin-bottom:12px}
+.dl{display:flex;gap:8px;flex-wrap:wrap}
+.dl a{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal-deep);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--surface)}
+.dl a:hover{border-color:var(--teal-deep)}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.swatch{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface)}
+.swatch .chip{height:88px}
+.swatch .meta{padding:12px 16px}
+.swatch .name{font-weight:600;font-size:15px}
+.swatch .hex{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.swatch button{margin-top:8px;font-family:"IBM Plex Mono",monospace;font-size:12px;background:none;border:1px solid var(--line);border-radius:6px;padding:4px 8px;color:var(--teal-deep);cursor:pointer}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:12px 16px;font-size:15px;border-bottom:1px solid var(--line)}
+th{font-weight:600;background:var(--mint)}
+tr:last-child td{border-bottom:none}
+td.mono{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
+.specimen{font-size:28px;line-height:1.3}
+.specimen.bagel{font-family:"Bagel Fat One",cursive}
+.specimen.bricolage{font-family:"Bricolage Grotesque",sans-serif;font-weight:600}
+.specimen.public{font-family:"Public Sans",sans-serif}
+.specimen.mono{font-family:"IBM Plex Mono",monospace;font-size:20px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.rules ul{list-style:none}
+.rules li{padding:8px 0 8px 24px;position:relative;color:var(--muted);font-size:15px}
+.rules li::before{content:"";position:absolute;left:0;top:15px;width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.rules li.no::before{background:var(--coral)}
+.rules li b{color:var(--ink);font-weight:600}
+.quote{background:var(--mint);border-radius:16px;padding:24px;font-size:18px}
+.quote p+p{margin-top:12px}
+.quote .src{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--teal-deep)}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px}
+footer a{color:var(--teal-deep);text-decoration:none;font-weight:600}
+@media (max-width:640px){h1{font-size:32px}.stage{padding:40px 16px}.specimen{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="wordmark" href="/">gru<b>OSS!</b></a>
+    <a class="link" href="/brand-kit">Brand kit</a>
+    <a class="link" href="/press-kit">Press kit</a>
+    <span class="spacer"></span>
+    <a class="btn ghost" href="/">Torna al sito</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="eyebrow">Brand kit · versione 1.0 · dicembre 2026</p>
+    <h1>Il marchio Gruoss, pronto da usare bene</h1>
+    <p class="lead">Gruoss è l'assistenza domiciliare verificata: OSS e infermieri con credenziali controllate su fonti pubbliche ufficiali prima della prenotazione. Qui trovi logo, colori, caratteri e le regole per usarli senza sbagliare.</p>
+    <div class="hero-actions">
+      <a class="btn" href="./assets/brand/gruoss-brand-kit.zip" download>Scarica il pacchetto completo</a>
+      <a class="btn ghost" href="/press-kit">Vai al press kit</a>
+    </div>
+    <div class="stage"><img src="./assets/brand/logo-lockup-bianco.svg" alt="Marchio Sassolino e wordmark gruOSS! in bianco su fondo menta"></div>
+    <p class="stage-note">Lockup principale: Sassolino + gruOSS! su menta identità</p>
+  </div>
+
+  <section>
+    <h2>Logo</h2>
+    <p class="sub">Il marchio è il Sassolino: una g a sasso con il punto satellite corallo. Il wordmark è gruOSS! in Bagel Fat One, convertito in tracciati: usa sempre i file, non ricomporlo con un font.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="preview mint"><img src="./assets/brand/logo-lockup-bianco.svg" alt="Lockup bianco"></div>
+        <h3>Lockup su menta</h3>
+        <p>Versione principale, per fondi menta e fotografie scure.</p>
+        <div class="dl"><a href="./assets/brand/logo-lockup-bianco.svg" download>SVG</a><a href="./assets/brand/lockup-bianco.png" download>PNG</a></div>
+      </div>
+      <div class="card">
+        <div class="preview cream"><img src="./assets/brand/logo-lockup-ink.svg" alt="Lockup inchiostro"></div>
+        <h3>Lockup su chiaro</h3>
+        <p>Versione inchiostro per documenti, stampa e fondi chiari.</p>
+        <div class="dl"><a href="./assets/brand/logo-lockup-ink.svg" download>SVG</a><a href="./assets/brand/logo-lockup-1200.png" download>PNG</a></div>
+      </div>
+      <div class="card">
+        <div class="preview mint"><img src="./assets/brand/logo-sassolino.svg" alt="Marchio Sassolino bianco"></div>
+        <h3>Solo marchio</h3>
+        <p>Icone, avatar, favicon e spazi stretti dove il wordmark non entra.</p>
+        <div class="dl"><a href="./assets/brand/logo-sassolino.svg" download>SVG bianco</a><a href="./assets/brand/logo-sassolino-ink.svg" download>SVG inchiostro</a><a href="./assets/brand/logo-mark-800.png" download>PNG</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Colori</h2>
+    <p class="sub">Il menta è il colore di marca. Per testi e pulsanti si usa il menta profondo, che resta leggibile: il bianco sul menta chiaro non ha contrasto sufficiente per i testi piccoli.</p>
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:#00BFA5"></div><div class="meta"><p class="name">Menta identità</p><p class="hex">#00BFA5</p><button data-copy="#00BFA5">Copia</button></div></div>
+      <div class="swatch"><div class="chip" style="background:#00796B"></div><div class="meta"><p class="name">Menta profondo</p><p class="hex">#00796B</p><button data-copy="#00796B">Copia</button></div></div>
+      <div class="swatch"><div class="chip" style="background:#FF5A5F"></div><div class="meta"><p class="name">Corallo satellite</p><p class="hex">#FF5A5F</p><button data-copy="#FF5A5F">Copia</button></div></div>
+      <div class="swatch"><div class="chip" style="background:#22314A"></div><div class="meta"><p class="name">Inchiostro</p><p class="hex">#22314A</p><button data-copy="#22314A">Copia</button></div></div>
+      <div class="swatch"><div class="chip" style="background:#FFF8F1;border-bottom:1px solid var(--line)"></div><div class="meta"><p class="name">Crema</p><p class="hex">#FFF8F1</p><button data-copy="#FFF8F1">Copia</button></div></div>
+      <div class="swatch"><div class="chip" style="background:#D9F6EF"></div><div class="meta"><p class="name">Menta chiaro</p><p class="hex">#D9F6EF</p><button data-copy="#D9F6EF">Copia</button></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tipografia</h2>
+    <p class="sub">Quattro caratteri, tutti con licenza SIL Open Font License 1.1: uso commerciale libero, nessun canone. Caratteri grandi: il pubblico principale ha più di 45 anni.</p>
+    <table>
+      <tr><th>Carattere</th><th>Uso</th><th>Esempio</th></tr>
+      <tr><td>Bagel Fat One</td><td>Wordmark e titoli brevi di marca</td><td class="specimen bagel">gruOSS!</td></tr>
+      <tr><td>Bricolage Grotesque</td><td>Titoli</td><td class="specimen bricolage">Sai chi entra in casa tua</td></tr>
+      <tr><td>Public Sans</td><td>Testi e interfaccia</td><td class="specimen public">Operatori verificati su fonti ufficiali</td></tr>
+      <tr><td>IBM Plex Mono</td><td>Etichette e dati</td><td class="specimen mono">FNOPI · SILF · 2026</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Regole d'uso</h2>
+    <p class="sub">Poche regole, ferme. Se un materiale non contiene una prova di fiducia — una fonte, un numero, un nome — non è finito.</p>
+    <div class="rules">
+      <div class="card">
+        <h3>Da fare</h3>
+        <ul>
+          <li><b>Area di rispetto:</b> lascia intorno al logo uno spazio pari a due volte il diametro del punto corallo</li>
+          <li><b>Dimensione minima:</b> lockup 96 px a schermo, 24 mm in stampa</li>
+          <li><b>Prova di fiducia sempre presente:</b> «verificato su albo FNOPI», «qualifica controllata sul portale SILF»</li>
+          <li><b>Persone vere</b> in foto e video: operatori e famiglie reali, luce naturale</li>
+          <li><b>Prezzi prima della conferma:</b> base, urgenza +20%, notte +20%, totale</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Da non fare</h3>
+        <ul>
+          <li class="no"><b>Non ricolorare</b> il marchio e non separare il punto corallo dal Sassolino</li>
+          <li class="no"><b>Non deformare</b> né ricomporre il wordmark con un font</li>
+          <li class="no"><b>Niente immagini generate da AI</b> per volti, voci o scene: la fiducia è il prodotto</li>
+          <li class="no"><b>Niente linguaggio da commissioni:</b> Gruoss porta a casa operatori sanitari verificati, non «una mano in più»</li>
+          <li class="no"><b>Niente superlativi vuoti</b> e niente promesse mediche</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Voce</h2>
+    <p class="sub">Diretta, calda, con ironia napoletana dosata. Frasi corte. Si parla alla famiglia, non «all'utente». L'ironia sta nelle scene quotidiane, mai sulla fragilità.</p>
+    <div class="quote">
+      <p>«Sai chi entra in casa tua. L'abbiamo verificato noi.»</p>
+      <p>«Mamma comanda. Noi portiamo l'aiuto giusto, controllato.»</p>
+      <p>«Urgenza? +20% e sei il primo della fila. Anche di notte.»</p>
+      <p class="src">Promessa e registro verbale Gruoss</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Scarica tutto</h2>
+    <p class="sub">Il pacchetto contiene i logo in SVG e PNG, la palette e le regole d'uso in formato testo, pronti per stamperie e fornitori.</p>
+    <a class="btn" href="./assets/brand/gruoss-brand-kit.zip" download>Scarica gruoss-brand-kit.zip</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© gruOSS! · Campania, Italia · <a href="/">Sito</a> · <a href="/press-kit">Press kit</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Termini</a></p>
+    <p style="margin-top:8px">Per usi del marchio non coperti da questa pagina: <a href="mailto:vik.bibiano@gmail.com">vik.bibiano@gmail.com</a></p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var v=b.getAttribute('data-copy');
+    if(navigator.clipboard){navigator.clipboard.writeText(v);}
+    b.textContent='Copiato';
+    setTimeout(function(){b.textContent='Copia';},1400);
+  });
+});
+</script>
+</body>
+</html>
