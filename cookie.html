@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cookie Policy gruoss — gruOSS!</title>
-<meta name="description" content="Cookie Policy gruoss di gruOSS! (versione 2026-12-v2).">
+<meta name="description" content="Cookie Policy gruoss di gruOSS! (versione 2027-01-v1).">
 <meta name="theme-color" content="#00BFA5">
 <link rel="canonical" href="https://gruoss.it/cookie">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -66,25 +66,31 @@ footer a{color:var(--teal-deep);font-weight:700;text-decoration:none}
 <main class="document">
   <div class="wrap">
     <div class="doc-meta">
-      <span class="badge">Versione 2026-12-v2</span>
-      <span class="badge">In vigore dal 2026-12-15</span>
+      <span class="badge">Versione 2027-01-v1</span>
+      <span class="badge">In vigore dal 2027-01-02</span>
     </div>
     <h1>Cookie Policy gruoss</h1>
-    <p class="doc-lead">Documento informativo di gruOSS! — ultimo aggiornamento 2026-12-15.</p>
+    <p class="doc-lead">Documento informativo di gruOSS! — ultimo aggiornamento 2027-01-02.</p>
     <article class="card">
 <div class="notice">[Documento segnaposto in attesa del parere legale]</div>
-<h2>1. Cosa usiamo</h2>
-<p>La piattaforma gruoss utilizza <strong>esclusivamente cookie e meccanismi di memorizzazione tecnici necessari</strong> al funzionamento del sito web. <strong>Non sono installati cookie di profilazione, tracciamento pubblicitario o analytics di terze parti.</strong></p>
-<h2>2. Cookie tecnici necessari</h2>
-<div class="md-table"><table><thead><tr><th>Nome</th><th>Tipologia</th><th>Scopo</th><th>Durata</th></tr></thead><tbody><tr><td><code>sb-*</code> (sessione autenticazione)</td><td>tecnico</td><td>mantiene la sessione di accesso (PKCE)</td><td>per la sessione</td></tr><tr><td><code>gruoss_cookie_consent</code></td><td>tecnico</td><td>ricorda l&#x27;accettazione di questa policy</td><td>12 mesi</td></tr></tbody></table></div>
+<h2>1. In sintesi</h2>
+<p>La piattaforma gruoss utilizza <strong>cookie e meccanismi di memorizzazione tecnici necessari</strong> al funzionamento del sito e delle app. Le <strong>statistiche d'uso pseudonime (PostHog Cloud EU)</strong> vengono attivate <strong>solo con il tuo consenso esplicito</strong> (banner o impostazioni) e sono <strong>revocabili in ogni momento</strong>. Rifiutare non impedisce l'accesso ai contenuti (nessun "cookie wall").</p>
+<h2>2. Cookie e local storage tecnici necessari (inventario)</h2>
+<div class="md-table"><table><thead><tr><th>Nome</th><th>Fornitore</th><th>Tipologia</th><th>Scopo</th><th>Durata</th></tr></thead><tbody><tr><td><code>sb-*</code> (sessione autenticazione)</td><td>Supabase</td><td>tecnico</td><td>mantiene la sessione di accesso (PKCE)</td><td>per la sessione</td></tr><tr><td><code>gruoss_cookie_consent</code></td><td>gruoss</td><td>tecnico</td><td>registra la prova del consenso: timestamp, versione banner e policy, azione e scelte granulari</td><td>12 mesi</td></tr><tr><td>storage di sessione/impostazioni app (es. AsyncStorage nativo)</td><td>gruoss</td><td>tecnico</td><td>sessione, impostazioni (es. intro vista, dimensione testo)</td><td>fino a cancellazione/revoca</td></tr></tbody></table></div>
 <p>Questi strumenti non raccolgono informazioni per finalità commerciali e non vengono condivisi con terze parti per il tracciamento.</p>
-<h2>3. Assenza di tracking</h2>
-<ul><li>Nessun pixel pubblicitario, nessun profilatore, nessun cookie di social network.</li><li>Nessuna analisi comportamentale di terze parti: gli eventuali log server sono tecnici e trattati come descritto nell&#x27;Informativa Privacy.</li></ul>
-<h2>4. Come disabilitare i cookie</h2>
-<p>I cookie tecnici non richiedono consenso e non possono essere disattivati senza compromettere il funzionamento del sito (login, sicurezza). Puoi comunque:</p>
-<ul><li>cancellare i cookie dalle impostazioni del browser in ogni momento;</li><li>configurare il browser per bloccare i cookie di terze parti o ricevere un avviso prima dell&#x27;installazione (le modalità variano per browser e dispositivo);</li><li>in caso di blocco, alcune funzioni (accesso, consensi) potrebbero non operare correttamente.</li></ul>
-<p>Per le app mobili non esistono cookie di browser: valgono le informazioni di memorizzazione tecnica (sessione, impostazioni) descritte nell&#x27;Informativa Privacy.</p>
-<h2>5. Contatti</h2>
+<h2>3. Analisi d'uso pseudonime (solo con consenso)</h2>
+<p>Con il tuo consenso esplicito la piattaforma usa <strong>PostHog Cloud EU</strong> (PostHog Inc., infrastruttura in Unione Europea — Irlanda) per statistiche d'uso <strong>pseudonime e aggregate</strong>: miglioramento del servizio, esiti di ricerca e di pagamento (solo esito), errori (solo tipo/codice). Dettagli su finalità e dati: <a href="/privacy">Informativa Privacy</a>, sezione 8.</p>
+<p><strong>MAI vengono inviati</strong>: dati sanitari, indirizzi, testi liberi/note/chat, documenti, codice fiscale, nome, e-mail, telefono.</p>
+<h3>3.1 Inventario local storage analytics (creato SOLO dopo il consenso)</h3>
+<div class="md-table"><table><thead><tr><th>Nome</th><th>Fornitore</th><th>Finalità</th><th>Durata</th><th>Categoria</th></tr></thead><tbody><tr><td><code>ph_*</code> (ID pseudonimo anonimo, coda eventi, preferenze opt-in/opt-out)</td><td>PostHog (Cloud EU)</td><td>statistiche d'uso pseudonime</td><td>[DA VERIFICARE: durata di persistenza PostHog, da confermare su fonti SDK/documentazione]</td><td>analytics (consenso)</td></tr><tr><td>chiavi di coda/offset SDK PostHog (<code>ph_*</code> su AsyncStorage nativo)</td><td>PostHog (Cloud EU)</td><td>buffering eventi offline</td><td>[DA VERIFICARE]</td><td>analytics (consenso)</td></tr></tbody></table></div>
+<p>Dopo la revoca le preferenze opt-out vengono conservate per far rispettare la tua scelta; l'ID pseudonimo viene azzerato.</p>
+<h2>4. Assenza di tracking</h2>
+<ul><li>Nessun pixel pubblicitario, nessun profilatore pubblicitario, nessun cookie di social network.</li><li>Autocapture e session replay di PostHog sono disattivati in configurazione.</li><li>Gli eventuali log server sono tecnici e trattati come descritto nell'Informativa Privacy.</li></ul>
+<h2>5. Niente cookie wall</h2>
+<p>Puoi consultare tutte le pagine anche rifiutando le analytics: nessun contenuto è riservato a chi accetta.</p>
+<h2>6. Come revocare o modificare il consenso</h2>
+<ul><li><strong>App</strong>: Profilo → Privacy e dati → "Analisi d'uso pseudonime" (stop immediato degli eventi) — oppure il link cookie policy del banner.</li><li><strong>Browser</strong>: cancellare i cookie dalle impostazioni del browser; cancellando <code>gruoss_cookie_consent</code> il banner ripropone la scelta.</li><li>I cookie tecnici non richiedono consenso e non possono essere disattivati senza compromettere il funzionamento (login, sicurezza).</li></ul>
+<h2>7. Contatti</h2>
 <p>Domande sui cookie: privacy@gruoss.it.</p>
     </article>
   </div>
